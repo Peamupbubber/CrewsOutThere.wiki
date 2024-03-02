@@ -15,8 +15,6 @@ Version 5.0
 | 5.0 | 5/31/23 | Hunter | Revising SDS |
 | 6.0 | 10/12/23 | Henry | Revising SDS to reflect new requirements for Fall 2023 |
 
-[[_TOC_]]
-
 https://gitlab.cs.wwu.edu/202310-crew/crew/-/wikis/Software-Requirements-Specification
 
 # Introduction
